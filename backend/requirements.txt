@@ -10,3 +10,7 @@ soundfile
 scipy
 torch
 torchvision
+python-dotenv
+python-docx
+pdfplumber
+openai-whisper

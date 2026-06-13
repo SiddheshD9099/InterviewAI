@@ -28,7 +28,7 @@ python -m venv venv
 # Windows:
 venv\Scripts\activate
 # Linux/Mac:
-source venv/bin/activate
+source venv/Scripts/activate
 
 # Install dependencies
 cd backend
